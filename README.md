@@ -30,8 +30,8 @@ Follow these steps to set up the project locally:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/skycast-weather.git
-   cd skycast-weather
+   git clone https://github.com/heytoshan/Weather-App.git
+   cd Weather-App
    ```
 
 2. **Install dependencies**:
@@ -70,5 +70,9 @@ This project is configured for seamless deployment on **Vercel**. Simply connect
 
 The application features a premium **Glassmorphism** aesthetic, designed with a focus on visual hierarchy, readability, and modern aesthetics.
 
+## ⚖️ License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ---
-Built with ✨ by [Your Name]
+Built with ✨ by [Toshan](https://github.com/heytoshan)
